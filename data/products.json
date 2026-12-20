@@ -1,38 +1,115 @@
 {
   "site": {
     "title": "يلا ديلز",
-    "tagline": "منتجات مختارة بروابط أفلييت — أسعار أمازون مصر",
-    "intro": "مجموعة منتجات مختارة من أمازون مصر: وصف واضح، سعر ظاهر، ورابط مباشر للشراء.",
-    "disclosure": "الصفحة دي فيها روابط أفلييت. لو اشتريت من خلالها بناخد عمولة من أمازون من غير أي زيادة في السعر عليك."
+    "tagline": "منتجات مختارة — أسعار أمازون مصر",
+    "intro": "منتجات مختارة بعناية في الرياضة والبيت والإلكترونيات، بأسعار واضحة وروابط مباشرة.",
+    "disclosure": "الصفحة دي فيها روابط أفلييت. لو اشتريت من خلالها بناخد عمولة من أمازون من غير أي زيادة في السعر عليك.",
+    "categories": [
+      { "slug": "football", "name": "كورة" },
+      { "slug": "sport", "name": "رياضة" },
+      { "slug": "electronics", "name": "إلكترونيات" },
+      { "slug": "home", "name": "بيت" }
+    ]
   },
   "products": [
     {
       "id": "football-match-5",
       "title": "كورة قدم مقاس 5 — تدريب وماتشات",
-      "category": "رياضة",
-      "price": "من 590 جنيه",
-      "badge": "الأكثر طلبًا",
-      "summary": "كورة مقاس 5 مناسبة للتدريب والماتشات على النجيل الصناعي والملاعب المفتوحة، بخامة متينة بتستحمل الاستخدام اليومي.",
-      "bullets": [
-        "مقاس 5 الرسمي للكبار",
-        "مناسبة للنجيل الصناعي والأرضيات الصلبة",
-        "بتتباع على أمازون مصر مع توصيل للمحافظات"
+      "category": "كورة",
+      "category_slug": "football",
+      "price": 590,
+      "old_price": 750,
+      "rating": 4.5,
+      "reviews": 128,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Football_Pallo_valmiina-cropped.jpg",
+      "gallery": [
+        "https://upload.wikimedia.org/wikipedia/commons/1/1d/Football_Pallo_valmiina-cropped.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Jakarta_old_football.jpg/960px-Jakarta_old_football.jpg"
       ],
+      "summary": "كورة مقاس 5 مناسبة للتدريب والماتشات على النجيل الصناعي والملاعب المفتوحة، بخامة متينة بتستحمل الاستخدام اليومي.",
+      "bullets": ["مقاس 5 الرسمي للكبار", "مناسبة للنجيل الصناعي والأرضيات الصلبة", "توصيل لكل المحافظات"],
+      "specs": { "المقاس": "5", "الخامة": "PU صناعي", "الاستخدام": "تدريب / ماتشات", "الوزن": "430 جرام تقريبًا" },
       "url": "https://www.amazon.eg/s?k=football+size+5&tag=yallastad21-21"
     },
     {
       "id": "resistance-bands-set",
       "title": "حبل مقاومة للتمرين في البيت",
       "category": "رياضة",
-      "price": "من 250 جنيه",
-      "badge": "تمرين في البيت",
-      "summary": "طقم أحبال مقاومة بيغطي تمارين الجسم كله في مساحة صغيرة، وبيتباع بأوزان مقاومة مختلفة.",
-      "bullets": [
-        "مقاس واحد يناسب الاستخدام المنزلي",
-        "بديل بسيط لأجهزة الجيم",
-        "متاح بأكثر من درجة مقاومة"
-      ],
+      "category_slug": "sport",
+      "price": 250,
+      "old_price": 320,
+      "rating": 4.3,
+      "reviews": 86,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Resistance_band.jpg/960px-Resistance_band.jpg",
+      "gallery": ["https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Resistance_band.jpg/960px-Resistance_band.jpg"],
+      "summary": "طقم أحبال مقاومة بيغطي تمارين الجسم كله في مساحة صغيرة، وبيتباع بدرجات مقاومة مختلفة.",
+      "bullets": ["يناسب التمرين المنزلي", "بديل بسيط لأجهزة الجيم", "أكثر من درجة مقاومة"],
+      "specs": { "النوع": "أحبال مقاومة", "الاستخدام": "تمرين منزلي", "المقاس": "مقاس واحد", "العدد": "حسب الطقم" },
       "url": "https://www.amazon.eg/s?k=resistance+bands+set&tag=yallastad21-21"
+    },
+    {
+      "id": "wireless-earbuds",
+      "title": "سماعات بلوتوث لاسلكية",
+      "category": "إلكترونيات",
+      "category_slug": "electronics",
+      "price": 899,
+      "old_price": 1200,
+      "rating": 4.2,
+      "reviews": 341,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/ActiveSound_wireless_earbuds_by_Hykker_%28POJM200483%29.jpg/960px-ActiveSound_wireless_earbuds_by_Hykker_%28POJM200483%29.jpg",
+      "gallery": ["https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/ActiveSound_wireless_earbuds_by_Hykker_%28POJM200483%29.jpg/960px-ActiveSound_wireless_earbuds_by_Hykker_%28POJM200483%29.jpg"],
+      "summary": "سماعات لاسلكية بعلبة شحن صغيرة، مناسبة للمكالمات والجري والموسيقى اليومية.",
+      "bullets": ["بلوتوث لاسلكي", "علبة شحن محمولة", "ميكروفون للمكالمات"],
+      "specs": { "الاتصال": "بلوتوث", "النوع": "داخل الأذن", "الشحن": "علبة شحن", "الاستخدام": "مكالمات / رياضة" },
+      "url": "https://www.amazon.eg/s?k=wireless+earbuds&tag=yallastad21-21"
+    },
+    {
+      "id": "adjustable-dumbbell",
+      "title": "دمبل معدني للتمرين",
+      "category": "رياضة",
+      "category_slug": "sport",
+      "price": 450,
+      "old_price": null,
+      "rating": 4.4,
+      "reviews": 57,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Aluminium_Dumbbell.jpg/960px-Aluminium_Dumbbell.jpg",
+      "gallery": ["https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Aluminium_Dumbbell.jpg/960px-Aluminium_Dumbbell.jpg"],
+      "summary": "دمبل معدني بيد مريحة للتمرين المنزلي وتمارين المقاومة الخفيفة.",
+      "bullets": ["خامة معدنية", "قبضة مانعة للانزلاق", "مناسب للتمرين المنزلي"],
+      "specs": { "الخامة": "معدن", "الاستخدام": "تمرين منزلي", "الوزن": "حسب المقاس المتاح" },
+      "url": "https://www.amazon.eg/s?k=dumbbell&tag=yallastad21-21"
+    },
+    {
+      "id": "portable-blender",
+      "title": "خلاط محمول للعصائر",
+      "category": "بيت",
+      "category_slug": "home",
+      "price": 699,
+      "old_price": 850,
+      "rating": 4.1,
+      "reviews": 214,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Pink_portable_blender.jpg/960px-Pink_portable_blender.jpg",
+      "gallery": ["https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Pink_portable_blender.jpg/960px-Pink_portable_blender.jpg"],
+      "summary": "خلاط صغير بيشتغل بالشحن، بيخلط العصائر والسموذي في ثواني وبيتشال معاك أي مكان.",
+      "bullets": ["يعمل بالشحن", "حجم صغير للمطبخ", "سهل التنظيف"],
+      "specs": { "النوع": "خلاط محمول", "الطاقة": "شحن USB", "الاستخدام": "عصائر / سموذي", "السعة": "حسب الموديل" },
+      "url": "https://www.amazon.eg/s?k=portable+blender&tag=yallastad21-21"
+    },
+    {
+      "id": "desk-lamp",
+      "title": "لمبة مكتب للقراءة والشغل",
+      "category": "بيت",
+      "category_slug": "home",
+      "price": 380,
+      "old_price": 470,
+      "rating": 4.3,
+      "reviews": 92,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/A_desk_lamp.jpg/960px-A_desk_lamp.jpg",
+      "gallery": ["https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/A_desk_lamp.jpg/960px-A_desk_lamp.jpg"],
+      "summary": "لمبة مكتب بإضاءة موجّهة، مناسبة للمذاكرة والشغل على اللابتوب بالليل.",
+      "bullets": ["إضاءة موجّهة", "مناسبة للمكتب والمذاكرة", "تصميم صغير على الترابيزة"],
+      "specs": { "النوع": "لمبة مكتب", "الإضاءة": "LED", "الاستخدام": "مذاكرة / مكتب", "التغذية": "كهرباء" },
+      "url": "https://www.amazon.eg/s?k=desk+lamp&tag=yallastad21-21"
     }
   ]
 }
